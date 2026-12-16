@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "hold_up_totem",
+  "version": "${version}",
+  "name": "Hold Up Totem",
+  "description": "Shows the totem-holding arm pose as a standalone client-side mod.",
+  "environment": "client",
+  "entrypoints": { "client": ["de.holduptotem.HoldUpTotemClient"] },
+  "mixins": ["hold_up_totem.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.17.3",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

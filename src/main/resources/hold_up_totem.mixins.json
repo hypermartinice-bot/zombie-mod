@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "de.holduptotem.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["PlayerEntityRendererMixin", "PlayerRenderStateMixin", "BipedEntityModelMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
